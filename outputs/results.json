@@ -1,0 +1,11 @@
+{
+  "E0": {
+    "arch": "resnet18",
+    "img_size": 224,
+    "preprocessing": "none",
+    "qwk": 0.8706,
+    "f1_macro": 0.6725,
+    "referral_sens": 0.8732,
+    "best_val_qwk": 0.8866
+  }
+}
