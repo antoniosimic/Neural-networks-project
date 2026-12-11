@@ -1,0 +1,6 @@
+run,experiment,img_size,balancing,best_val_qwk,test_qwk,test_f1_macro,test_referral_sens,test_referral_specificity,epochs_run,best_epoch,batch_size,training_minutes,peak_cuda_mib
+E2_224_weighted_s42,E2,224,weighted,0.8757,0.8416,0.6168,0.8169,0.9775,10,6,32,32.48,921.0
+E2_384_weighted_s42,E2,384,weighted,0.9081,0.8708,0.6469,0.8732,0.9678,10,6,32,37.15,2772.9
+E2_512_weighted_s42,E2,512,weighted,0.914,0.8664,0.659,0.8404,0.9743,13,9,32,50.42,4394.5
+E3_512_no_weights_s42,E3,512,none,0.9,0.8749,0.6664,0.9108,0.9486,10,6,32,24.85,4394.5
+E3_512_oversampling_s42,E3,512,oversampling,0.9102,0.8547,0.6525,0.8779,0.9614,9,5,32,24.05,4394.5
