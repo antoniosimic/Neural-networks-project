@@ -1,0 +1,182 @@
+{
+  "run": "E2_512_weighted_crop_s42",
+  "baseline": "E2_512_weighted_s42",
+  "preprocessing": "black-border crop, cutoff 10",
+  "protocol": {
+    "source_commit": "ffd744debd5df3913a7893274e6e64addf155fe9",
+    "split_sha256": "673057bd8ac54396db599abf1768956f521d6b29fa0d297f968f430b17ab581e",
+    "dataset": "APTOS 2019 original training PNGs",
+    "image_dir": "data\\train_images",
+    "seed": 42,
+    "precision": "FP32",
+    "batch_size": 32,
+    "train_workers": 4,
+    "eval_workers": 0,
+    "pin_memory": true,
+    "loader_seeding": "Separate worker and sampler generators, each seeded with 42",
+    "initialization": "IMAGENET1K_V1, new five-class head",
+    "class_weights": [
+      0.41,
+      1.98,
+      0.73,
+      3.79,
+      2.49
+    ],
+    "max_epochs": 15,
+    "early_stopping_patience": 4,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR",
+    "oversampling_draws": 2615,
+    "cuda_deterministic": true,
+    "cuda_benchmark": false
+  },
+  "status": "complete",
+  "started_at": "2026-12-11T18:51:44+01:00",
+  "opencv": "4.11.0",
+  "initial_weights_sha256": "c64f1530234fed6009f92bf9170bd81c2532b605c0a142ea8099b82a824c456b",
+  "history": {
+    "train_loss": [
+      1.0390110453045847,
+      0.7737127167772836,
+      0.6725095826398803,
+      0.5890309111110111,
+      0.5227950215453627,
+      0.4555794588979298,
+      0.3773309822406185,
+      0.3352908594316552,
+      0.2688933361556744,
+      0.24995242884350552
+    ],
+    "val_loss": [
+      0.8742364571495677,
+      0.7674304712741826,
+      0.729953085401774,
+      0.766496547463975,
+      0.6714659225672882,
+      0.6676876642678937,
+      0.717191577598766,
+      0.6991532834862888,
+      0.7211194409566787,
+      0.7625173298396298
+    ],
+    "val_qwk": [
+      0.7932,
+      0.8668,
+      0.8804,
+      0.8531,
+      0.8593,
+      0.9007,
+      0.8912,
+      0.8755,
+      0.8952,
+      0.8919
+    ],
+    "epoch_seconds": [
+      308.0864487999934,
+      263.14786530000856,
+      261.40079369999876,
+      263.21039039999596,
+      261.71653890000016,
+      260.2757530999952,
+      260.89107830000285,
+      262.0563772000023,
+      260.6850228999974,
+      265.19728919999034
+    ]
+  },
+  "best_val_qwk": 0.9007,
+  "best_epoch": 6,
+  "epochs_run": 10,
+  "seconds": 2667.5,
+  "peak_cuda_mib": 4395.0,
+  "checkpoint_sha256": "f0e3189976baa95f1bb0fc4ea779b107a5b19df7b60298746e35e0d78867ccdf",
+  "validation": {
+    "qwk": 0.9007,
+    "f1_macro": 0.7352,
+    "referral_sens": 0.9151,
+    "referral_specificity": 0.9646,
+    "referral_counts": {
+      "true_positive": 194,
+      "false_negative": 18,
+      "false_positive": 11,
+      "true_negative": 300
+    },
+    "per_class": {
+      "0": {
+        "precision": 0.9808429118773946,
+        "recall": 0.9922480620155039,
+        "f1-score": 0.9865125240847784,
+        "support": 258
+      },
+      "1": {
+        "precision": 0.7368421052631579,
+        "recall": 0.7924528301886793,
+        "f1-score": 0.7636363636363637,
+        "support": 53
+      },
+      "2": {
+        "precision": 0.8360655737704918,
+        "recall": 0.7183098591549296,
+        "f1-score": 0.7727272727272727,
+        "support": 142
+      },
+      "3": {
+        "precision": 0.42105263157894735,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.5647058823529412,
+        "support": 28
+      },
+      "4": {
+        "precision": 0.7692307692307693,
+        "recall": 0.47619047619047616,
+        "f1-score": 0.5882352941176471,
+        "support": 42
+      }
+    },
+    "confusion_matrix": [
+      [
+        256,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        42,
+        9,
+        0,
+        2
+      ],
+      [
+        4,
+        11,
+        102,
+        21,
+        4
+      ],
+      [
+        0,
+        0,
+        4,
+        24,
+        0
+      ],
+      [
+        1,
+        2,
+        7,
+        12,
+        20
+      ]
+    ]
+  },
+  "finished_at": "2026-12-11T19:37:30+01:00",
+  "comparison": {
+    "verdict": "lower",
+    "delta_val_qwk": -0.0133,
+    "original_val_qwk": 0.914,
+    "cropped_val_qwk": 0.9007
+  }
+}
