@@ -1,0 +1,4 @@
+run,experiment,img_size,balancing,best_val_qwk,test_qwk,test_f1_macro,test_referral_sens,test_referral_specificity,epochs_run,best_epoch,batch_size,training_minutes,arch,formulation,seed,trainable_parameters,exact_grade,off_by_one,off_by_two_or_more,grade_2_to_1,missed_referrals,false_referrals
+E0,E0,224,weighted,0.8866,0.8706,0.6725,0.8732,0.9646,14,10,32,,resnet18,classification,42,11179077,428,66,30,19,27,11
+E4_224_ordinal_s42,E4,224,weighted,0.9154,0.8791,0.6277,0.8967,0.9550,12,8,32,14.45,resnet18,ordinal_regression,42,11178564,424,77,23,17,22,14
+E5_224_efficientnet_b0_s42,E5,224,weighted,0.8731,0.8241,0.5803,0.7746,0.9807,6,2,32,7.31,efficientnet_b0,classification,42,4013953,400,88,36,35,48,6

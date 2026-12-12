@@ -87,5 +87,37 @@
     "f1_macro": 0.6525,
     "referral_sens": 0.8779,
     "minutes": 24.05
+  },
+  "E4_224_ordinal_s42": {
+    "arch": "resnet18",
+    "img_size": 224,
+    "preprocessing": "none",
+    "best_val_qwk": 0.9154,
+    "experiment": "E4",
+    "seed": 42,
+    "balancing": "weighted",
+    "batch_size": 32,
+    "epochs_run": 12,
+    "best_epoch": 8,
+    "qwk": 0.8791,
+    "f1_macro": 0.6277,
+    "referral_sens": 0.8967,
+    "minutes": 14.45
+  },
+  "E5_224_efficientnet_b0_s42": {
+    "arch": "efficientnet_b0",
+    "img_size": 224,
+    "preprocessing": "none",
+    "best_val_qwk": 0.8731,
+    "experiment": "E5",
+    "seed": 42,
+    "balancing": "weighted",
+    "batch_size": 32,
+    "epochs_run": 6,
+    "best_epoch": 2,
+    "qwk": 0.8241,
+    "f1_macro": 0.5803,
+    "referral_sens": 0.7746,
+    "minutes": 7.31
   }
 }
