@@ -1,0 +1,4 @@
+,best_epoch,minutes,val_qwk,Δ val QWK,iznad praga,test_qwk,test_accuracy,test_f1_macro,test_referral_sens,test_referral_spec
+224 px,10,3.7,0.905,0.0,–,0.8709,0.8263,0.6676,0.9061,0.9518
+384 px,13,9.2,0.9097,0.0046999999999999265,ne,0.8818,0.8244,0.6874,0.8592,0.9711
+512 px,12,17.2,0.9166,0.011599999999999944,ne,0.8549,0.8092,0.6374,0.8779,0.9678

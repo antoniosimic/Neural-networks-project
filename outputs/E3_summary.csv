@@ -1,0 +1,4 @@
+,best_epoch,minutes,val_qwk,Δ val QWK,iznad praga,test_qwk,test_accuracy,test_f1_macro,test_referral_sens,test_referral_spec
+težine,10,3.7,0.905,0.0,–,0.8709,0.8263,0.6676,0.9061,0.9518
+bez korekcije,7,3.9,0.9074,0.0023999999999999577,ne,0.8478,0.813,0.6032,0.892,0.955
+oversampling,12,3.8,0.9031,-0.0019000000000000128,ne,0.8571,0.8073,0.6439,0.8873,0.9486

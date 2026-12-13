@@ -3,9 +3,10 @@ data/
 aptos2019-blindness-detection/
 *.zip
 
-# Generirani izlazi (osim fiksne podjele i rezultata eksperimenata)
-outputs/
-!outputs/split.csv
+# Težine modela (velike, mogu se ponovno istrenirati); rezultati, grafovi i sažeci u outputs/ idu na git
+outputs/checkpoints/
+*.pt
+*.tmp
 
 # Kaggle vjerodajnice
 kaggle.json

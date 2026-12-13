@@ -1,0 +1,4 @@
+,mean,mean,mean,mean,mean,std,std,std,std,std
+,val_qwk,test_qwk,test_f1_macro,test_referral_sens,test_referral_spec,val_qwk,test_qwk,test_f1_macro,test_referral_sens,test_referral_spec
+variant,,,,,,,,,,
+original,0.8972333333333333,0.8664,0.6581,0.8842,0.9582,0.006741167060185702,0.011153026495081961,0.01283393937962932,0.023603177752158713,0.008466404195406696
