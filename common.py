@@ -45,8 +45,8 @@ from tqdm.auto import tqdm
 ROOT      = Path(__file__).resolve().parent
 PREP_DIR  = ROOT / "data" / "prep"
 SPLIT_CSV = ROOT / "outputs" / "split.csv"
-RUNS_DIR  = ROOT / "outputs" / "runs"          # rezultati (JSON) – idu na git
-CKPT_DIR  = ROOT / "outputs" / "checkpoints"   # težine modela – ne idu na git
+RUNS_DIR  = ROOT / "outputs" / "runs"          # rezultati (JSON)
+CKPT_DIR  = ROOT / "outputs" / "checkpoints"   # težine modela
 FIG_DIR   = ROOT / "outputs" / "figures"
 for _d in (RUNS_DIR, CKPT_DIR, FIG_DIR):
     _d.mkdir(parents=True, exist_ok=True)
@@ -294,11 +294,9 @@ def evaluate(model, loader, criterion, formulation):
 
 
 def run(cfg: Config, force: bool = False) -> dict:
-    """Trenira i evaluira jednu konfiguraciju. Gotova pokretanja učitava iz outputs/runs/."""
     record_path = RUNS_DIR / f"{cfg.name}.json"
     if record_path.exists() and not force:
         rec = json.loads(record_path.read_text(encoding="utf-8"))
-        # polja dodana kasnije (npr. accum_steps) u starijim zapisima imaju zadanu vrijednost
         saved = {**asdict(Config(name=cfg.name)), **rec["config"]}
         if saved != asdict(cfg):
             raise ValueError(f"{cfg.name}: spremljeno pokretanje ima drukčiju konfiguraciju "
@@ -380,7 +378,6 @@ def run(cfg: Config, force: bool = False) -> dict:
 
 # ------------------------------------------------------------------ analiza
 def runs_table(records: list[dict]) -> pd.DataFrame:
-    """Jedan redak po pokretanju."""
     rows = []
     for r in records:
         c = r["config"]
